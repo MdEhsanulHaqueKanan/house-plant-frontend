@@ -1,0 +1,5 @@
+{
+  "name": "House Plant Species Identifier",
+  "description": "An elegant web application that uses AI to identify the species of a house plant from an uploaded image. Features a modern, clean, and organic design with glassmorphism effects.",
+  "requestFramePermissions": []
+}
