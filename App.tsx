@@ -165,7 +165,7 @@ export default function App() {
 
     try {
       // Send the request to your local Flask API.
-      const response = await fetch('https://house-plant-identifier-api.onrender.com/predict', {
+      const response = await fetch('https://ehsanulhaque92-house-plant-api.hf.space/predict', {
         method: 'POST',
         body: formData,
       });
